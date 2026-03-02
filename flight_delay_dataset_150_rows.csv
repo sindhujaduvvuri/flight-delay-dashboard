@@ -1,0 +1,151 @@
+Flight_Date,Airline,Flight_Number,Origin,Destination,Distance_km,Departure_Delay_Min,Arrival_Delay_Min,Delay_Reason
+10-02-2024,IndiGo,IN854,Delhi,Pune,913,31,28,Technical
+07-01-2024,IndiGo,IN617,Pune,Delhi,411,11,7,Technical
+08-02-2024,IndiGo,IN325,Hyderabad,Pune,1680,89,96,Crew Issues
+29-01-2024,SpiceJet,SP384,Delhi,Goa,676,89,92,Air Traffic
+10-01-2024,Air India,AI967,Kolkata,Delhi,539,48,41,Air Traffic
+23-01-2024,SpiceJet,SP180,Delhi,Pune,1290,68,61,Crew Issues
+05-02-2024,SpiceJet,SP777,Kolkata,Chennai,743,90,82,Weather
+15-01-2024,SpiceJet,SP564,Mumbai,Goa,826,12,14,Air Traffic
+10-02-2024,SpiceJet,SP818,Bangalore,Hyderabad,1077,26,37,Air Traffic
+29-02-2024,IndiGo,IN376,Bangalore,Kolkata,851,20,24,Crew Issues
+29-02-2024,Air India,AI510,Kolkata,Goa,464,29,20,Air Traffic
+18-01-2024,IndiGo,IN505,Hyderabad,Kolkata,994,27,37,Crew Issues
+26-02-2024,Vistara,VI651,Bangalore,Hyderabad,635,31,44,None
+17-01-2024,Vistara,VI193,Pune,Bangalore,799,17,23,Crew Issues
+18-02-2024,IndiGo,IN710,Mumbai,Bangalore,1635,20,35,Crew Issues
+05-01-2024,Vistara,VI981,Pune,Chennai,1308,67,65,None
+01-03-2024,IndiGo,IN214,Mumbai,Pune,1449,34,48,Air Traffic
+19-01-2024,Vistara,VI619,Bangalore,Chennai,356,33,39,Technical
+28-02-2024,IndiGo,IN256,Chennai,Goa,1658,64,73,Technical
+24-01-2024,Air India,AI471,Delhi,Kolkata,1013,62,52,Weather
+26-02-2024,SpiceJet,SP849,Hyderabad,Delhi,843,72,64,Weather
+01-02-2024,IndiGo,IN371,Bangalore,Mumbai,1701,60,67,Technical
+03-02-2024,Vistara,VI508,Hyderabad,Kolkata,1762,25,37,Air Traffic
+12-02-2024,SpiceJet,SP165,Goa,Chennai,1274,15,12,Technical
+22-01-2024,IndiGo,IN334,Hyderabad,Kolkata,801,0,-8,Weather
+05-01-2024,IndiGo,IN319,Kolkata,Delhi,1402,30,28,Crew Issues
+04-02-2024,Air India,AI199,Goa,Mumbai,1318,52,48,Weather
+12-02-2024,Vistara,VI789,Kolkata,Hyderabad,1191,59,72,Weather
+11-02-2024,IndiGo,IN294,Delhi,Chennai,1044,13,10,Technical
+04-02-2024,Vistara,VI995,Bangalore,Chennai,725,35,39,Technical
+29-02-2024,IndiGo,IN956,Goa,Pune,1477,12,3,None
+01-01-2024,IndiGo,IN985,Hyderabad,Mumbai,1182,62,67,Technical
+26-01-2024,IndiGo,IN392,Bangalore,Chennai,354,49,47,Crew Issues
+28-01-2024,Vistara,VI853,Bangalore,Mumbai,957,27,18,None
+04-02-2024,IndiGo,IN973,Kolkata,Delhi,452,74,79,None
+03-02-2024,Air India,AI169,Delhi,Kolkata,514,23,15,None
+13-02-2024,Air India,AI140,Pune,Delhi,1516,31,39,None
+09-02-2024,IndiGo,IN367,Pune,Kolkata,1545,72,78,Air Traffic
+14-01-2024,SpiceJet,SP568,Hyderabad,Bangalore,1160,16,27,Air Traffic
+21-01-2024,IndiGo,IN650,Delhi,Chennai,1622,72,65,Weather
+14-01-2024,SpiceJet,SP261,Bangalore,Hyderabad,490,31,32,Air Traffic
+29-01-2024,SpiceJet,SP999,Delhi,Pune,1485,38,49,Weather
+09-01-2024,SpiceJet,SP719,Mumbai,Delhi,1483,19,17,Air Traffic
+14-01-2024,SpiceJet,SP357,Hyderabad,Pune,1648,33,39,Crew Issues
+27-02-2024,IndiGo,IN441,Mumbai,Pune,1217,35,26,Weather
+19-02-2024,Air India,AI674,Chennai,Mumbai,1254,70,82,Crew Issues
+01-01-2024,IndiGo,IN696,Mumbai,Pune,655,69,60,Air Traffic
+05-02-2024,Air India,AI466,Pune,Mumbai,435,39,40,Weather
+14-01-2024,Air India,AI342,Mumbai,Hyderabad,1496,52,61,Technical
+25-02-2024,Air India,AI901,Bangalore,Chennai,400,22,35,Air Traffic
+29-02-2024,Vistara,VI993,Hyderabad,Bangalore,676,89,82,Crew Issues
+03-01-2024,Vistara,VI328,Hyderabad,Mumbai,1292,44,43,Technical
+02-01-2024,Air India,AI459,Pune,Bangalore,920,8,22,Air Traffic
+11-02-2024,Vistara,VI371,Kolkata,Delhi,586,33,28,None
+03-01-2024,IndiGo,IN218,Pune,Bangalore,992,55,64,None
+25-01-2024,Air India,AI803,Chennai,Delhi,1243,0,6,None
+16-02-2024,Air India,AI421,Kolkata,Hyderabad,493,85,85,None
+12-02-2024,IndiGo,IN512,Chennai,Kolkata,983,85,88,Air Traffic
+14-02-2024,SpiceJet,SP730,Bangalore,Mumbai,1211,85,87,Technical
+06-02-2024,SpiceJet,SP540,Pune,Chennai,350,38,37,Technical
+20-02-2024,SpiceJet,SP584,Goa,Hyderabad,1255,86,82,None
+20-02-2024,Air India,AI443,Mumbai,Hyderabad,1405,84,94,None
+06-01-2024,Air India,AI350,Chennai,Mumbai,757,18,8,Weather
+31-01-2024,IndiGo,IN606,Goa,Hyderabad,1639,73,69,Crew Issues
+26-01-2024,Air India,AI897,Bangalore,Pune,1758,0,14,Weather
+28-01-2024,Air India,AI670,Bangalore,Goa,1775,66,70,Weather
+16-01-2024,IndiGo,IN709,Goa,Mumbai,1301,85,91,None
+21-01-2024,Vistara,VI560,Pune,Goa,1472,57,52,Crew Issues
+17-01-2024,Air India,AI381,Chennai,Goa,1417,62,72,Technical
+29-01-2024,IndiGo,IN182,Chennai,Mumbai,906,42,42,None
+09-01-2024,Air India,AI165,Hyderabad,Chennai,1771,19,31,Technical
+27-01-2024,Vistara,VI952,Kolkata,Chennai,1304,53,44,Technical
+27-01-2024,Vistara,VI460,Delhi,Goa,1529,48,53,Weather
+20-01-2024,Vistara,VI324,Pune,Chennai,1468,77,74,Crew Issues
+18-01-2024,Vistara,VI841,Goa,Delhi,1146,43,54,Crew Issues
+11-01-2024,Vistara,VI677,Bangalore,Kolkata,1443,3,5,None
+12-02-2024,IndiGo,IN151,Mumbai,Pune,1227,17,21,Technical
+17-01-2024,Vistara,VI384,Kolkata,Mumbai,1281,41,41,Crew Issues
+18-02-2024,Vistara,VI153,Chennai,Goa,517,60,50,None
+01-03-2024,SpiceJet,SP353,Hyderabad,Pune,490,83,74,Weather
+13-01-2024,IndiGo,IN677,Bangalore,Mumbai,608,60,71,Weather
+01-03-2024,Air India,AI721,Goa,Kolkata,874,47,42,None
+17-02-2024,IndiGo,IN689,Bangalore,Hyderabad,571,74,64,Air Traffic
+13-02-2024,Vistara,VI204,Pune,Kolkata,756,9,17,Technical
+14-02-2024,SpiceJet,SP538,Mumbai,Goa,1509,5,6,None
+12-02-2024,SpiceJet,SP942,Mumbai,Kolkata,1676,43,33,Crew Issues
+01-02-2024,IndiGo,IN545,Pune,Bangalore,1651,58,70,Technical
+12-01-2024,SpiceJet,SP972,Goa,Hyderabad,1242,75,73,Air Traffic
+16-01-2024,IndiGo,IN784,Chennai,Hyderabad,849,59,67,None
+25-01-2024,SpiceJet,SP463,Delhi,Chennai,1015,23,28,Technical
+21-02-2024,SpiceJet,SP110,Kolkata,Bangalore,1570,89,87,None
+03-02-2024,Air India,AI807,Mumbai,Bangalore,1182,62,69,Technical
+31-01-2024,Vistara,VI514,Goa,Pune,385,11,10,Technical
+14-02-2024,Air India,AI643,Chennai,Pune,1541,47,52,None
+23-01-2024,Vistara,VI357,Kolkata,Bangalore,1789,58,56,Air Traffic
+15-01-2024,IndiGo,IN296,Hyderabad,Bangalore,594,68,82,Technical
+14-01-2024,Vistara,VI202,Chennai,Pune,1557,67,76,Air Traffic
+23-02-2024,Air India,AI825,Chennai,Mumbai,1089,22,21,Weather
+04-02-2024,Air India,AI753,Chennai,Delhi,461,70,69,Technical
+25-02-2024,Vistara,VI590,Mumbai,Goa,375,73,72,Crew Issues
+29-01-2024,SpiceJet,SP510,Bangalore,Delhi,867,61,54,Weather
+01-02-2024,IndiGo,IN354,Delhi,Bangalore,655,72,71,Weather
+08-01-2024,Vistara,VI404,Hyderabad,Goa,1420,48,52,Crew Issues
+25-02-2024,Vistara,VI881,Chennai,Kolkata,1621,7,16,Weather
+14-01-2024,Air India,AI665,Chennai,Pune,516,20,17,Technical
+05-01-2024,Air India,AI398,Delhi,Chennai,1272,88,97,Crew Issues
+03-01-2024,Air India,AI803,Chennai,Pune,929,89,93,Weather
+15-01-2024,SpiceJet,SP372,Hyderabad,Chennai,585,69,66,Technical
+22-02-2024,Air India,AI395,Mumbai,Delhi,689,39,48,None
+29-01-2024,IndiGo,IN612,Goa,Kolkata,972,89,91,Air Traffic
+04-02-2024,Vistara,VI718,Goa,Delhi,1574,5,8,Air Traffic
+17-01-2024,IndiGo,IN883,Mumbai,Bangalore,1730,73,81,Weather
+13-02-2024,SpiceJet,SP384,Delhi,Goa,708,60,66,Crew Issues
+12-01-2024,Vistara,VI428,Goa,Delhi,1312,44,47,Air Traffic
+12-02-2024,IndiGo,IN778,Bangalore,Hyderabad,1193,88,93,Air Traffic
+01-03-2024,Vistara,VI218,Delhi,Chennai,530,40,38,Air Traffic
+19-02-2024,Vistara,VI292,Delhi,Pune,1461,59,62,Weather
+03-02-2024,SpiceJet,SP662,Goa,Kolkata,1255,6,2,Air Traffic
+09-01-2024,SpiceJet,SP918,Goa,Kolkata,1342,15,5,None
+16-01-2024,Air India,AI330,Chennai,Kolkata,378,70,73,Weather
+23-02-2024,IndiGo,IN621,Goa,Delhi,1676,19,24,Air Traffic
+15-02-2024,SpiceJet,SP664,Pune,Goa,1338,60,57,Crew Issues
+10-01-2024,Vistara,VI891,Hyderabad,Kolkata,1390,17,9,Air Traffic
+20-02-2024,Vistara,VI843,Kolkata,Goa,1389,34,24,Air Traffic
+20-01-2024,Vistara,VI665,Bangalore,Chennai,1453,61,62,Air Traffic
+18-02-2024,Vistara,VI492,Goa,Bangalore,736,89,86,None
+15-01-2024,Vistara,VI495,Delhi,Hyderabad,1318,90,105,Crew Issues
+12-02-2024,Air India,AI990,Goa,Delhi,608,64,72,Air Traffic
+07-01-2024,Vistara,VI519,Mumbai,Kolkata,1285,1,14,Technical
+25-02-2024,Air India,AI765,Mumbai,Chennai,892,43,52,Crew Issues
+06-01-2024,SpiceJet,SP732,Pune,Bangalore,1633,62,69,Weather
+05-01-2024,Air India,AI554,Chennai,Mumbai,535,55,48,Weather
+11-01-2024,SpiceJet,SP483,Delhi,Mumbai,1014,7,6,Air Traffic
+28-01-2024,Air India,AI274,Hyderabad,Kolkata,1193,72,83,Technical
+12-01-2024,IndiGo,IN246,Pune,Chennai,1749,30,35,None
+15-01-2024,Vistara,VI394,Chennai,Hyderabad,872,85,75,Crew Issues
+13-02-2024,Air India,AI806,Mumbai,Chennai,1057,75,74,Crew Issues
+17-01-2024,Vistara,VI490,Chennai,Mumbai,1137,61,54,Technical
+06-02-2024,SpiceJet,SP381,Chennai,Pune,954,2,13,Crew Issues
+01-01-2024,IndiGo,IN324,Goa,Pune,936,29,38,Air Traffic
+10-02-2024,Air India,AI742,Chennai,Pune,1700,87,81,Weather
+11-02-2024,IndiGo,IN849,Chennai,Goa,1252,4,12,Air Traffic
+09-01-2024,IndiGo,IN905,Chennai,Bangalore,1200,22,18,Technical
+04-02-2024,SpiceJet,SP864,Chennai,Goa,686,32,37,Air Traffic
+25-02-2024,SpiceJet,SP980,Mumbai,Chennai,504,18,32,Technical
+13-02-2024,Vistara,VI226,Kolkata,Delhi,1158,1,-1,None
+30-01-2024,SpiceJet,SP791,Chennai,Kolkata,1130,81,82,Weather
+15-01-2024,Vistara,VI763,Delhi,Kolkata,1499,41,50,Technical
+05-01-2024,Vistara,VI138,Chennai,Pune,1186,14,8,Weather
+20-01-2024,Vistara,VI564,Mumbai,Delhi,830,68,62,Crew Issues
